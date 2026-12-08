@@ -1,0 +1,90 @@
+---
+title: ITニュースダイジェスト 2026-12-08
+listTitle: ITニュースダイジェスト 2026-12-08 — Anthropic・アモデイ氏がAI一時停止に条件付き賛成、KubeVirtがCNCF卒業、Copilot導入企業で新規採用29%減、PAL CLOSET・DoorDash・Exchangeゼロデイの計6件。
+date: 2026-12-08
+category: NEWS
+tags: [NEWS, IT, AI, セキュリティ, 開発ツール, 業界動向]
+summary: AnthropicのアモデイCEOが検証可能な形でのAI開発一時停止に条件付き賛成を表明し、KubeVirtがCNCFの卒業プロジェクトに。MIT・Microsoftの調査でCopilot導入企業の新規採用が29%減少したことも判明。PAL CLOSET・DoorDashの大規模情報漏えいとExchange Serverのゼロデイ脆弱性も報告された。
+kicker: Daily Digest
+heroTitle: 'ITニュースダイジェスト<br><span class="em">2026-12-08</span>'
+sub: 'その日押さえておきたいITニュースを新技術・法改正・訴訟の観点でまとめたダイジェスト。'
+metaTags:
+  - IT NEWS
+  - AI
+  - セキュリティ
+  - 開発ツール
+  - 業界動向
+footerNote: '// daily digest · auto-generated'
+disclaimer: '※ 本記事はAIが上記情報源を基に自動収集・要約したニュースダイジェストです。要約には誤りを含む可能性があるため、詳細・正確な内容は各出典元でご確認ください。'
+---
+
+## AnthropicのアモデイCEO、検証可能な形でのAI開発「世界的な一時停止」に条件付きで賛成
+
+AnthropicのダリオCEOは12月6日(現地時間)、X(旧Twitter)への投稿で、中国を含む世界規模でのAI開発一時停止について、各国の順守状況を検証できる形で実現するなら賛成する立場を示した。
+
+AI・LLM動向案件。ただし一時停止の実現や長期維持の可能性は「極めて低い」とし、より現実的な案として世界的な開発ペースの減速を改めて提案した。具体的には、民主主義国は法規制でペースを抑え、中国にはAI向け半導体の輸出規制やモデル蒸留の取り締まりで減速を促し、生物兵器など危険用途のAI利用禁止で国際合意を目指すべきだとした。これらを組み合わせれば安全性・アライメント研究に1〜2年以上の猶予を確保できる可能性があるという。同日の別の投稿では、Anthropicのロビー活動は政府の監督を避けつつAI開発を加速させるものだとの批判に反論し、リスク評価や試験・監査の義務化など自身のエッセイで提案した規制を支持すると明言。流出した連邦法案文書で州独自規制を制限する範囲が広すぎた点は誤りだったと認めた。
+
+出典: [ITmedia NEWS](https://www.itmedia.co.jp/news/article/2612/08/2000003819/)
+
+## Kubernetes上で仮想マシンを扱う「KubeVirt」、CNCFの卒業プロジェクトに 立ち上げから10年
+
+CNCFは11月10日、Kubernetes上で仮想マシンをコンテナと同様にデプロイ・スケジューリング・監視できるOSS「KubeVirt」を卒業プロジェクトに認定したと発表した。
+
+開発ツール・言語・OSS動向案件。コンテナ化できないアプリが残るため従来のVM環境とKubernetes環境が並立し運用が複雑になるという課題を、両者を横断する統一的な本番運用基盤の提供で解決するプロジェクトとして、十分に成熟したと判断された。立ち上げから10年を経ての卒業となる。最新版のKubeVirt 1.9ではKubernetesのDynamic Resource AllocationによるGPU割り当てがベータ版に進み、機密VM機能もAMD SEVがベータ版、Intel TDXがアルファ版、Arm CCAが開発中など、強化が続いている。
+
+出典: [Publickey](https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html)
+
+## GitHub Copilot導入企業、技術職の新規採用が29%減 若手エンジニアは約4割減 MITとMicrosoftが5414社を分析
+
+MITとMicrosoft Researchの研究チームが発表した論文「AI-Assisted Programming and Labor Demand」で、GitHub Copilotを導入した企業の技術職における四半期あたりの新規採用数が、導入しなかった場合より29%少なかったとの結果が示された。
+
+業界動向案件。GitHub Enterprise契約の定例見直し時期のずれを利用し、景気や企業の成長力といった他の要因を切り離してCopilot導入そのものの効果を推定する手法で、多国籍企業5414社(総従業員約4500万人、米プログラミング人材の約38%)を分析した。特に若手ソフトウェアエンジニアの採用は約40%減ったが、コードを書く比重が低いインフラ/システムエンジニア系の若手採用には明確な変化がなかった。一方でレイオフや離職、既存人員数には有意な変化はなく、経験者エンジニアの採用水準(学部卒業後の年数や修士・博士号保有率)は上昇した。研究チームは、仕様が決まった実装作業が中心で他業務から切り離しやすい若手業務がAIに代替されやすかったのではないかとみている。
+
+出典: [ITmedia NEWS](https://www.itmedia.co.jp/news/article/2612/08/2000003685/)
+
+## 「3COINS」などの公式通販「PAL CLOSET」に不正アクセス、退会者含む会員情報約960万件が流出
+
+アパレル大手のパルは12月8日、「3COINS」「CIAOPANIC」などの公式通販サイト「PAL CLOSET」が不正アクセスを受け、退会者を含む会員情報が流出したと発表した。
+
+セキュリティインシデント案件(本日1件目、最大3件枠)。流出が判明したのは12月1日で、調査によりシステムの一部にあった脆弱性が悪用され、サーバに保管されていた会員情報が外部へ流出したと判断された。流出件数は会員番号・氏名・メールアドレス・ハッシュ化されたパスワード・生年月日・会員ランク・累計購入金額・届け先情報・電話番号・住所など約960万件(アカウント数)で、うち約408万件は注文情報。クレジットカード情報は保持しておらず対象外。パルは侵害サーバを隔離・外部通信を制限してECサイトを一時停止し、脆弱性修正とセキュリティ対策実施を確認した上で12月2日午後9時35分にサイトを再開した。外部連携の認証情報再発行や定期的な脆弱性診断の実施も進めるとしている。
+
+出典: [ITmedia NEWS](https://www.itmedia.co.jp/news/article/2612/08/2000003823/)
+
+## 米DoorDashに不正アクセス、新たに約1.2億件のメールアドレスが流出 AIツールで脆弱性を探索
+
+米フードデリバリー大手DoorDashは12月3日、AIツールを使う攻撃者がシステムの脆弱性を突いて不正アクセスしたと公表した。
+
+セキュリティインシデント案件(本日2件目、最大3件枠)。攻撃グループ「The Cabal」は12月4日に犯行を主張し約690万行のデータサンプルを公開、侵害情報通知サービスHave I Been Pwned(HIBP)はデータの真正性を確認したうえで、約2億7390万件のユニークなメールアドレスを確認したと報告した。このうち約56%は過去の漏えいデータに既に含まれていたため、新たに露出したのは約1億2050万件とされる。DoorDashが流出を認めたのは氏名・メールアドレス・電話番号・配達先住所・受け取り場所で、パスワードやクレジットカード情報、配達員の身分証番号は含まれないとしている。攻撃者は10月22日と11月25日にシステムの脆弱性を確認していたとされ、侵入時期は不明。DoorDashは影響を受けた利用者数を公表していない。
+
+出典: [BleepingComputer](https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/)
+
+## Exchange Serverに未パッチのゼロデイ、OWA狙うXSS攻撃で悪用確認 Microsoftが緊急緩和策
+
+Microsoftは、Exchange ServerのOutlook Web Access(OWA)を狙うなりすまし(スプーフィング)の脆弱性CVE-2026-145693が攻撃で悪用されていると警告した。
+
+セキュリティインシデント案件(本日3件目、最大3件枠)。細工したメールをOWAで開き特定の操作条件が満たされると、ブラウザ上で任意のJavaScriptが実行されうるクロスサイトスクリプティング(XSS)の脆弱性。対象はExchange Server Subscription Edition(SE)で、サポート終了済みのExchange 2016/2019も脆弱だが修正は提供されない。12月時点でセキュリティ更新プログラムは未公開のため、MailboxロールのSEサーバーでは緊急緩和サービス(EEMS)が自動適用され、EEMSを使えない環境では最新版のExchange On-premises Mitigation Tool(EOMT)を管理者権限で実行する暫定対応が案内されている。緩和策はカレンダー印刷やインライン画像表示などに副作用があり、恒久的な修正ではない点に注意が必要。
+
+出典: [BleepingComputer](https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/)
+
+## 今日のTips: PostgreSQLの`SELECT ... FOR UPDATE SKIP LOCKED`、ロック中の行を読み飛ばしてジョブキューの奪い合いを避けられる
+
+通常の`FOR UPDATE`は、他のトランザクションがロック中の行があるとそのロックが解放されるまで待機する。`SKIP LOCKED`オプションを付けると、すぐにロックできない行を結果から除外して待たずに処理を進められる。
+
+```sql
+BEGIN;
+
+-- 未処理ジョブを1件取得。他のワーカーがロック中のジョブは読み飛ばす
+SELECT id, payload FROM jobs
+WHERE status = 'pending'
+ORDER BY id LIMIT 1
+FOR UPDATE SKIP LOCKED;
+
+UPDATE jobs SET status = 'done' WHERE id = 42; -- 取得したid
+COMMIT;
+```
+
+複数のワーカーが同時に実行しても同じジョブを二重に取得せず、待ち行列を並列に消化できる。
+
+<Note>公式ドキュメントは、読み飛ばしによって一貫したデータの見え方が得られないため汎用的な用途には向かないと明記している。キューのように複数のコンシューマが同じテーブルから作業を取り出す用途が想定された拡張で、SQL標準には含まれないPostgreSQL独自の機能。エラーで止める`NOWAIT`とは挙動が異なる点にも注意。</Note>
+
+参考: [SELECT - PostgreSQL Documentation](https://www.postgresql.org/docs/current/sql-select.html)
