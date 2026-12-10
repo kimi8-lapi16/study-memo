@@ -1,0 +1,94 @@
+---
+title: ITニュースダイジェスト 2026-12-10
+listTitle: ITニュースダイジェスト 2026-12-10 — GoogleがWorkspaceに「Gemini agent」「minis」展開、GoogleとMITが量子コンピュータ初の商用契約、CloudflareのCLI「cf」1.0正式リリース、Kodakがマイクロフィルム製造再開、学研・HashiCorp・iMessageのセキュリティ3件の計7件。
+date: 2026-12-10
+category: NEWS
+tags: [NEWS, IT, AI, 新技術, 開発ツール, 業界動向, セキュリティ]
+summary: Googleが汎用AIエージェント「Gemini agent」と特化型「minis」をWorkspaceに展開し、GoogleとMITは量子コンピューティングで初の商用契約を結んだ。CloudflareはAIエージェント対応の統合CLI「cf」を1.0として正式リリース。学研の共通IDへの不正アクセスやHashiCorpのCI侵害、iMessageを悪用した追跡攻撃などセキュリティ関連も3件報告された。
+kicker: Daily Digest
+heroTitle: 'ITニュースダイジェスト<br><span class="em">2026-12-10</span>'
+sub: 'その日押さえておきたいITニュースを新技術・法改正・訴訟の観点でまとめたダイジェスト。'
+metaTags:
+  - IT NEWS
+  - AI
+  - 新技術
+  - 開発ツール
+  - 業界動向
+  - セキュリティ
+footerNote: '// daily digest · auto-generated'
+disclaimer: '※ 本記事はAIが上記情報源を基に自動収集・要約したニュースダイジェストです。要約には誤りを含む可能性があるため、詳細・正確な内容は各出典元でご確認ください。'
+---
+
+## Google、企業向け「Gemini agent」と特化型「minis」をWorkspaceに展開
+
+Googleは12月9日(現地時間)、複数のアプリをまたいで作業を進める汎用AIエージェント「Gemini agent」と、特定業務に特化した「minis」を、日本を含む世界でGoogle Workspaceの法人向け各プランに順次展開すると発表した。
+
+AI・LLM動向案件。Gemini agentは目標を伝えると、Gmail・Googleドライブ・ドキュメントに加えMCP経由でMicrosoft 365・Salesforce・Slack・Jiraなど他社サービスとも連携しながら、調査・分析・資料作成・コーディングといった複数段階の作業を進める。「minis」は新入社員の受け入れ準備や週次報告書作成のような継続業務を担当するエージェントで、個人向けの「personal minis」とチーム共有用の「Team minis」があり、与えられた権限を超えた動作を防ぐ設計とされる。対象はBusiness Starter/Standard/Plus・Enterprise(Enterprise Starter、教育機関向け、個人向けGoogle Oneは対象外)で、Business Starterではアプリ内統合のない制限付き提供となる。管理者向けには、minisの一覧確認やポリシー適用ができる専用コンソールも用意される。
+
+出典: [ITmedia AI+](https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892/)
+
+## GoogleとMIT、量子コンピューティングで初の商用契約 2027年に専用機設置
+
+Google Quantum AIと米MITは、オンプレミス型の量子コンピューティングで両者初となる複数年の商用契約を締結したと発表した。
+
+新技術紹介案件。MITがマサチューセッツ州ケンブリッジに新設した「Quantum Systems Laboratory」への専用アクセス権をMITが購入する契約で、装置の構築・設置・運用・継続的なサポートはGoogle Quantum AIが担う。装置の設置は2027年から始まる予定で、量子コンピュータが大学の専用研究施設に商用契約の形で導入される事例として注目されている。
+
+出典: [GIGAZINE](https://gigazine.net/news/20261210-google-mit-quantum-computer/)
+
+## Cloudflare、AIエージェント対応の統合CLI「cf」1.0を正式リリース
+
+Cloudflareは12月8日、Cloudflareの全サービスを1本のCLIで操作できる「cf」のバージョン1.0を正式リリースし、新規・既存を問わずすべてのCloudflareプロジェクトで推奨される標準CLIに位置付けた。
+
+開発ツール・言語・OSS動向案件。Cloudflare APIの仕様から直接生成した2900超のコマンドを備え、従来のWranglerの約280コマンドより対応範囲が広い。出力は標準で構造化JSONとなり、`--dry-run`で設定変更前にリクエスト内容を確認できる。設定は型チェックの効くTypeScriptファイル`cloudflare.config.ts`で記述でき、`cf migrate`で既存のWrangler設定から移行できる。人間が使う際は読みやすく整形され、AIエージェントが使う際は余分な空白を省いてトークン消費を抑えるなど、人間とAIコーディングエージェントの双方を利用者として想定した設計になっている。WranglerでAIエージェントが占める利用割合は2025年の1桁台から2026年9月末に48%まで増えており、この流れを踏まえた移行だという。
+
+出典: [Cloudflare Changelog](https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/)
+
+## Kodak、サイバー攻撃対策需要でマイクロフィルムの製造再開
+
+米Eastman Kodakは12月8日(現地時間)、2025年に市場最後の大手供給業者が撤退して以来供給不足が続いていたマイクロフィルムの製造を再開すると発表した。
+
+業界動向案件。サイバー攻撃による改ざん・消去やランサムウェアでの暗号化のリスクを避けるため、ネットワーク経由の攻撃を受けにくい物理媒体でデジタルデータを補完的に保存したいという組織のニーズに応える狙い。幅16mm・35mmの計8製品を2027年から英Genus経由で世界販売し、所定の基準で現像・保管すれば500年の保存が可能という。政府機関・大学・図書館・企業などでの利用を想定している。
+
+出典: [ITmedia NEWS](https://www.itmedia.co.jp/news/article/2612/10/2000003893/)
+
+## 学研の共通IDに不正アクセス、未成年含む最大262万件の個人情報漏えい
+
+学研グループは12月9日、グループ共通の会員IDサービス「Gakken ID」のポータルサイトが不正アクセスを受け、未成年を含む最大約262万5000件の個人情報が漏えいした可能性があると発表した。
+
+セキュリティインシデント案件(本日1件目、最大3件枠)。ポータルサイトの脆弱性を突かれ、9日に被害が判明すると同日中にポータルサイトと連携する9社のサービスサイトを停止した。対象はID・氏名・生年月日・性別・住所・電話番号・メールアドレスで、利用したサービスにより漏えい項目は異なる。パスワードやクレジットカード情報、マイナンバー等の要配慮個人情報は含まれないとしており、10日正午時点で二次被害は確認されていない。サービス再開時期は未定で、グループをかたる不審なメールへの注意を呼びかけている。
+
+出典: [ITmedia NEWS](https://www.itmedia.co.jp/news/article/2612/10/2000003926/)
+
+## HashiCorpのCI環境に侵入、Vault・Terraformなど12リポジトリから署名鍵窃取のおそれ
+
+HashiCorpは12月5日、CI環境で2つのボットアカウントが乗っ取られ、Vault・Packerや主要クラウド向けTerraformプロバイダーなど12のリポジトリに認証情報窃取用のGitHub Actionsワークフローがpushされたことを確認した。
+
+セキュリティインシデント案件(本日2件目、最大3件枠)。攻撃者はVault・Packer・開発者ポータル・AWS/Google/Azure向けTerraformプロバイダーなど少なくとも6リポジトリから、本番・ステージング用のリリース署名キー、署名サービスの認証情報、Artifactoryトークン、Terraform Registry同期トークン、複数のGitHubトークン、開発者サイト用Vercelトークンを窃取したとみられる。盗んだ情報はGitHubのシークレットマスキングを回避するため、Base64や16進数でエンコードしてジョブログに出力し外部へ送信していた。署名鍵が流出した以上、今後の正規署名済みリリースであっても自動的に信頼すべきではないとされ、利用者にはバージョン固定・自動アップグレード停止・Terraformロックファイルの保持と、HashiCorpが認証情報のローテーションと修正完了を確認するまで新リリースの導入を控えるよう呼びかけている。
+
+出典: [BleepingComputer](https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software)
+
+## 「iMessage」悪用で端末・在席状況・おおよその位置を特定できる攻撃手法、独研究チームが実証
+
+ドイツ・シュトラールズント応用科学大学などの研究チームは、国際セキュリティ会議「CCS '26」で、iMessageの仕組みを悪用して相手に気付かれずに端末情報や在席状況、おおよその位置を特定できる攻撃手法を発表した。
+
+セキュリティインシデント案件(本日3件目、最大3件枠)。メールアドレスか電話番号だけでAppleの「Identity Service」に照会すると端末種別やOSバージョンまで特定でき、相手への通知なしかつ相手の端末がオフラインでも使える。画面に何も表示されない「サイレントピング」への応答時間を測ることで電源・画面点灯状態を継続監視できるほか、世界各地のサーバからの応答時間差で大陸・地域レベルの所在を推測することも可能という。端末ごとに個別の鍵で送信される性質を利用し、解析されにくいMacを避けて脆弱性の残るiPhoneだけを狙うといった選択的な攻撃もできるとしている。Appleは報告の大半で問題を再現・認定したが、2件は仕様上の挙動として修正を見送り、1件は2026年秋のリリースで対応予定とした。
+
+出典: [ITmedia NEWS](https://www.itmedia.co.jp/news/article/2612/10/2000003785/)
+
+## 今日のTips: Prismaのリレーション、`onDelete`未指定時の既定は必須ならRestrict・任意ならSetNull
+
+Prismaスキーマでリレーションの`onDelete`・`onUpdate`を省略すると、相手フィールドが必須リレーションか任意リレーションかで既定の挙動が変わる。任意リレーション(フィールドが`?`)では`onDelete`の既定は`SetNull`、必須リレーションでは`onDelete`の既定は`Restrict`になる(`onUpdate`はいずれも既定`Cascade`)。「とりあえず親レコードを消したら落ちた」という事故は、このデフォルト差を知らないと踏みやすい。
+
+```prisma
+model Post {
+  id       Int  @id @default(autoincrement())
+  authorId Int
+  // 必須リレーション: onDeleteを指定しないと既定はRestrictになり、
+  // 紐づくPostが残っているUserはdeleteできず例外になる
+  author   User @relation(fields: [authorId], references: [id])
+}
+```
+
+<Note>自己リレーションは例外で、外部キーのスカラーフィールドが全てオプションなら`onDelete`は`SetNull`、1つでも必須フィールドがあれば`onDelete`は`NoAction`になる。SQL ServerとMongoDBで自己リレーションを定義する場合は、循環を避けるため`onDelete`・`onUpdate`の両方に`NoAction`を明示しないとスキーマ検証エラーになる。</Note>
+
+参考: [Referential actions | Prisma Documentation](https://www.prisma.io/docs/orm/prisma-schema/data-model/relations/referential-actions)
