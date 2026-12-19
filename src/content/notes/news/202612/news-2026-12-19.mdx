@@ -1,0 +1,77 @@
+---
+title: ITニュースダイジェスト 2026-12-19
+listTitle: ITニュースダイジェスト 2026-12-19 — Googleが高速・低コストな新モデル「Gemini Helium」を発表、GitHubがPRに画像・図を添付できる「Pull request artifacts」を公開、こども家庭庁がSNS年齢制限は見送りガチャ課金は規制へと報告書案を提示、Node.js 26系の「緊急」脆弱性、メルカリ・メルペイの顧客情報流出の計5件。
+date: 2026-12-19
+category: NEWS
+tags: [NEWS, IT, AI, 開発ツール, 法改正, セキュリティ]
+summary: Googleは高速・低コストな新モデル「Gemini Helium」を無料ユーザー含め展開し、GitHubはPull Requestに画像や図を添付できる「Pull request artifacts」を公開した。こども家庭庁はSNSの年齢制限を見送りつつガチャ課金を規制する報告書案を示した一方、Node.js 26系の「緊急」脆弱性とメルカリ・メルペイの顧客情報流出も明らかになった。
+kicker: Daily Digest
+heroTitle: 'ITニュースダイジェスト<br><span class="em">2026-12-19</span>'
+sub: 'その日押さえておきたいITニュースを新技術・法改正・訴訟の観点でまとめたダイジェスト。'
+metaTags:
+  - IT NEWS
+  - AI
+  - 開発ツール
+  - 法改正
+  - セキュリティ
+footerNote: '// daily digest · auto-generated'
+disclaimer: '※ 本記事はAIが上記情報源を基に自動収集・要約したニュースダイジェストです。要約には誤りを含む可能性があるため、詳細・正確な内容は各出典元でご確認ください。'
+---
+
+## Google、高速・低コストな新モデル「Gemini Helium」発表 無料ユーザーにも提供
+
+Googleは12月18日(現地時間)、処理速度とコスト効率を重視した汎用AIモデル「Gemini Helium」を発表し、同日から世界で順次提供を開始した。
+
+AI・LLM動向案件。11月発表の高速・高効率モデル「Gemini 4 Hydrogen」の改良版で、推論に特化した「Gemini 4 Argon」「Gemini 4 Carbon」とは役割を分けている。AIモデル性能指標「Artificial Analysis Intelligence Index v5.1」では最高思考レベルで同クラス首位のスコアを獲得する一方、標準思考レベルでの出力トークン数はHydrogen比で4割以上削減したという。API料金はHydrogenと同じ(入力100万トークンあたり1.5ドル、出力7.5ドル)。開発者向けのGemini APIやGoogle Antigravityに加え、Geminiアプリの無料ユーザーにも自動選択の形で提供される。
+
+出典: [ITmedia NEWS](https://www.itmedia.co.jp/news/article/2612/19/2000004199/)
+
+## GitHub、プルリクエストに画像・図・グラフを添付できる「Pull request artifacts」公開
+
+GitHubは、プルリクエストに画像・図・グラフ・動画などを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開した。
+
+開発ツール・言語・OSS動向案件。従来のプルリクエストはコード差分と説明文が中心だったが、UI修正前後の比較画像や性能変化のグラフ、アーキテクチャ図、Copilotコードレビューの要約などを添付して変更内容を視覚的に補足できるようになる。AIによるコード生成が増えレビューがボトルネックになりやすい状況を受け、レビューを速くし、変更の記録をGitHub内に集約して後から追跡しやすくする狙いとみられる。
+
+出典: [Publickey](https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html), [ITmedia NEWS](https://www.itmedia.co.jp/news/article/2612/18/2000004172/)
+
+## こども家庭庁、SNSの年齢制限は見送り ガチャ課金は規制へ 有識者会議が報告書案
+
+こども家庭庁の有識者会議は12月18日、子供のネット利用を巡る規制のあり方について報告書案を示した。
+
+法改正・規制動向案件。SNSの利用について、心身への影響は「科学的なエビデンスが確立していない」として一律の年齢制限は導入しないが、代わりに影響力のある事業者にマイナンバーカード等を使った厳格な年齢確認やリスク評価の公表を義務付け、重大な違反には罰則も設ける。保護者に無断で高額課金されるトラブルを踏まえ、有料くじ(いわゆる「ガチャ課金」)を備えた一部オンラインゲームも新たに規制対象とする方針。チャット機能を持つゲームでの犯罪被害対策や、生成AIの子供向け利用実態調査も盛り込んだ。今後「青少年インターネット環境整備法」の改正案をまとめ、2027年の通常国会への提出を目指す。
+
+出典: [ITmedia NEWS](https://www.itmedia.co.jp/news/article/2612/18/2000004176/)
+
+## Node.js 26系に「緊急」脆弱性 V8のJSON.parseでメモリ破損、遠隔コード実行の恐れ
+
+Node.jsセキュリティチームは、組み込みJavaScriptエンジン「V8」の`JSON.parse()`に関わる脆弱性(CVE-2026-143945)を公表し、深刻度を「緊急」と評価した。
+
+セキュリティインシデント案件(本日1件目、最大3件枠)。深く入れ子になった特定の不正なJSONを渡すと構文エラーとして処理されつつメモリが壊れたまま処理が続行し、認証不要の遠隔攻撃でプロセスを異常終了させられるほか、特定条件下では任意コード実行につながる恐れがある。try/catchやフレームワークのJSON読み取り機能でも防げない。対象はNode.js 26系(26.15.0まで)とNode.js 27のアルファ版で、22系・24系は影響を受けない。修正版の26.15.1へ速やかに更新し、更新後は稼働中の全Node.jsプロセスを再起動する必要がある。
+
+出典: [ITmedia NEWS](https://www.itmedia.co.jp/news/article/2612/18/2000004178/)
+
+## メルカリ・メルペイ、顧客情報7216人分が流出か APIの設定不備で
+
+メルカリは12月18日、メルカリ・メルペイの顧客情報が外部からアクセス可能な状態になっていたと発表した。
+
+セキュリティインシデント案件(本日2件目、最大3件枠)。原因はAPIの設定不備で、12月2日の社内点検で流出の可能性を把握し、同日中に外部からのAPIアクセスを遮断した。対象は退会者を含む顧客7216人分で、識別番号やサービス利用状況の管理記録に加え、問い合わせ対応時の管理メモに記入された氏名・住所・生年月日・性別・電話番号・メールアドレス・問い合わせ内容などが含まれる可能性がある。マイナンバー、クレジットカード番号、ログインパスワードは含まれていないとしている。
+
+出典: [ITmedia NEWS](https://www.itmedia.co.jp/news/article/2612/18/2000004193/)
+
+## 今日のTips: Node.jsのrequire()でESMを読み込めるが、先頭awaitのあるモジュールはエラーになる
+
+Node.jsはv22.0.0/v20.17.0以降、CommonJS側の`require()`でESM(ECMAScript Modules)を同期的に読み込めるようになり、v25.4.0で実験的機能ではなくなった。ただし読み込めるのは完全に同期的なモジュールに限られ、モジュール自身またはそのimportグラフに先頭(トップレベル)の`await`が含まれる場合は`ERR_REQUIRE_ASYNC_MODULE`が投げられる。
+
+```js
+// distance.mjs
+export function distance(a, b) {
+  return Math.hypot(b.x - a.x, b.y - a.y);
+}
+
+// CommonJS側
+const { distance } = require('./distance.mjs');
+```
+
+<Note>戻り値はモジュール名前空間オブジェクトで、`default`エクスポートがある場合はツール互換のため`__esModule: true`が付与される(将来変わりうる実験的な扱い)。先頭awaitを含むモジュールは`import()`で読み込む必要がある。</Note>
+
+参考: [Node.js Docs: Loading ECMAScript modules using require()](https://nodejs.org/api/modules.html#loading-ecmascript-modules-using-require)
