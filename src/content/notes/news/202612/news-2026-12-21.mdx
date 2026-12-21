@@ -1,0 +1,75 @@
+---
+title: ITニュースダイジェスト 2026-12-21
+listTitle: ITニュースダイジェスト 2026-12-21 — 「State of JavaScript 2026」でReact・Next.jsが首位維持、MetaがMuseの会話を広告に活用へ方針転換、Cloud SQLでPostgreSQL 19プレビュー、鴻海子会社でNVIDIA半導体窃盗、ファミマのネットプリントで36万件漏えいの可能性の計5件。
+date: 2026-12-21
+category: NEWS
+tags: [NEWS, IT, 開発ツール, AI, クラウド, 業界動向, セキュリティ]
+summary: 「State of JavaScript 2026」ではReactとNext.jsが首位を維持する一方、回答者数は前年の5分の1に急減。MetaはパーソナルAI「Muse」の会話内容を広告に活用する方針へ転換し、Google CloudはCloud SQLでPostgreSQL 19のプレビュー提供を開始。鴻海子会社でのNVIDIA半導体窃盗や、ファミマ「ネットワークプリント」の不正アクセスも発覚した。
+kicker: Daily Digest
+heroTitle: 'ITニュースダイジェスト<br><span class="em">2026-12-21</span>'
+sub: 'その日押さえておきたいITニュースを新技術・法改正・訴訟の観点でまとめたダイジェスト。'
+metaTags:
+  - IT NEWS
+  - 開発ツール
+  - AI
+  - クラウド
+  - セキュリティ
+footerNote: '// daily digest · auto-generated'
+disclaimer: '※ 本記事はAIが上記情報源を基に自動収集・要約したニュースダイジェストです。要約には誤りを含む可能性があるため、詳細・正確な内容は各出典元でご確認ください。'
+---
+
+## 「State of JavaScript 2026」結果公開 React・Next.jsが首位維持、回答者は前年の5分の1に急減
+
+大規模アンケート「State of JavaScript 2026」の結果が公開された。回答者は約2627人で、前年の約1万2000人から大幅に減少した。
+
+開発ツール・言語・OSS動向案件。フロントエンドフレームワークはReactが87%で首位を維持、メタフレームワークはNext.jsが60%、Astroが34%で2位につけた。テストフレームワークはJest(78%)・Vitest(75%)・Playwright(72%)が僅差の三強状態、ビルドツールはwebpackとViteがともに88%で並んだ。主催者のSacha Greif氏は「ReactとVueをめぐって議論するのは少し時代錯誤」と述べ、記事はAIがコーディングする時代にフレームワーク選択の重要性が薄れつつあるのではないかと問いかけている。
+
+出典: [Publickey](https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html)
+
+## Meta、パーソナルAI「Muse」の会話内容を広告に活用へ 「共有しない」方針から転換
+
+米Metaは12月18日(現地時間)、パーソナルAIエージェント「Muse」に新機能「Interests Connector」を追加すると発表した。
+
+AI・LLM動向案件。Museとの会話から抽出した趣味・嗜好などの関心事を、同じMetaアカウントに紐づくInstagramやFacebookと共有し、早ければ2027年3月31日から広告のパーソナライズに利用する。既存ユーザーはオプトインだが、他サービスのプロフィールを登録済みの新規ユーザーには初期設定で有効になる。Metaは9月のMuse提供開始時点では会話データを広告システムと共有しないと説明しており、今回は方針転換となる。Meta AI製品責任者は、機能を無効にしても既に取得済みの関心事情報は利用され続ける可能性があるとも述べている。
+
+出典: [ITmedia NEWS](https://www.itmedia.co.jp/news/article/2612/21/2000004214/)
+
+## Cloud SQLでPostgreSQL 19がプレビュー提供開始 VACUUM FULLを無停止で行える「REPACK」など追加
+
+Google Cloudは、マネージドDBサービス「Cloud SQL」でPostgreSQL 19のプレビュー提供を始めた。
+
+クラウド・大規模障害案件。目玉は`VACUUM FULL`と`CLUSTER`の機能を統合した`REPACK`コマンドで、`CONCURRENTLY`オプションを付けると読み書きをブロックせずにオンラインでテーブルを再編成できる。このほか非同期I/Oワーカーの動的スケーリング、並列autovacuumの優先度付け、書き込み直後の読み取り整合性を確保する`WAIT FOR LSN`、ウィンドウ関数の`IGNORE NULLS`/`RESPECT NULLS`なども加わった。
+
+出典: [Google Cloud Blog](https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql)
+
+## 鴻海子会社でNVIDIA半導体の窃盗発覚、従業員全員を解雇 台湾当局が捜査
+
+台湾・鴻海科技集団(Foxconn)の子会社「鴻佰科技(Ingrasys Technology)」で、NVIDIA製半導体が盗まれ香港・中国に売却されていたことが発覚した。
+
+業界動向案件。新竹県の工場で半年ほどにわたり盗難が続いていたとみられ、少なくとも10人の従業員が関与、台湾当局は11人を勾留して捜査を進めている。被害額は報道によって幅があり、2000万台湾ドル(約9740万円)超とする報道と、6000万台湾ドル(約2億9200万円)とするTVBSの推定がある。鴻海は異常発覚後ただちに警察へ通報したとし、関与した子会社の従業員を全員解雇したという。AI半導体の供給網を巡る管理体制の甘さが改めて浮き彫りになった。
+
+出典: [GIGAZINE](https://gigazine.net/news/20261218-hon-hai-dismiss-subsidiary-employees/)
+
+## ファミマの「ネットワークプリント」に不正アクセス、印刷サムネイルなど36万件漏えいの可能性
+
+ファミリーマートは、スマホアプリ「ファミマネットワークプリント」の関連サーバが不正アクセスを受け、印刷データのサムネイル画像など最大36万5303件が漏えいした可能性があると発表した。
+
+セキュリティインシデント案件(本日1件目、最大3件枠)。対象はシャープマーケティングジャパンが提供する基盤に2026年11月30日〜12月16日の間にアップロードされた印刷情報の一部で、縮小プレビュー用サムネイルと印刷番号が中心。アプリは登録不要の匿名利用で氏名・住所は保持していないが、印刷データ自体に個人情報が含まれる可能性はある。12月16日未明に異常アクセスを検知してアクセス制限・修正を行い、17日に不正取得の形跡を確認してアプリを緊急停止した。認証・認可の強化など再発防止策を進めるとしている。
+
+出典: [ITmedia NEWS](https://www.itmedia.co.jp/news/article/2612/21/2000004202/)
+
+## 今日のTips: PostgreSQLのUNIQUE制約、NULL同士は既定では「重複」とみなされない
+
+**内容**: PostgreSQLのUNIQUE制約は、対象列の値がすべて等しい行が複数あると違反になるが、デフォルトではこの比較において2つのNULLは等しいとみなされない。そのため、UNIQUE制約がある列でも、NULLを含む行は(他の列が同じ値でも)複数格納できてしまう。
+
+```sql
+CREATE TABLE products (product_no integer UNIQUE, name text);
+INSERT INTO products VALUES (NULL, 'A'); -- 成功
+INSERT INTO products VALUES (NULL, 'B'); -- 成功(NULL同士は重複とみなされない)
+```
+
+PostgreSQL 15で追加された`NULLS NOT DISTINCT`句を列定義に付けると、NULL同士も重複とみなすよう挙動を変更できる。
+
+<Note>UNIQUE制約におけるNULLの扱いはSQL標準では実装依存とされており、他のDBMSでは挙動が異なる場合がある。移植性を重視するなら注意。</Note>
+
+参考: [PostgreSQL公式ドキュメント — Constraints](https://www.postgresql.org/docs/current/ddl-constraints.html)
