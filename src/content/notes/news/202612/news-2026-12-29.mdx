@@ -1,0 +1,74 @@
+---
+title: ITニュースダイジェスト 2026-12-29
+listTitle: ITニュースダイジェスト 2026-12-29 — Claudeデスクトップアプリの未公表端末情報収集モジュール、Linux「Anacron」の1年越しバックドア、クレディセゾン・LINE MUSICの不正アクセスに加え、AmazonとInstinctのAIエージェント連携の計5件。
+date: 2026-12-29
+category: NEWS
+tags: [NEWS, IT, AI, セキュリティ, 業界動向]
+summary: Anthropicは「Claude」デスクトップアプリに未公表の端末情報収集モジュールがあったと説明し削除、GoogleはLinuxのジョブスケジューラ「Anacron」に1年前から仕込まれていたバックドアを発見した。クレディセゾン・LINE MUSICでは不正アクセスによる情報漏えいの可能性が判明し、AmazonはAIアシスタント「Instinct」と提携してAIエージェント経由の商品発見に対応する。
+kicker: Daily Digest
+heroTitle: 'ITニュースダイジェスト<br><span class="em">2026-12-29</span>'
+sub: 'その日押さえておきたいITニュースを新技術・法改正・訴訟の観点でまとめたダイジェスト。'
+metaTags:
+  - IT NEWS
+  - AI
+  - セキュリティ
+  - 業界動向
+footerNote: '// daily digest · auto-generated'
+disclaimer: '※ 本記事はAIが上記情報源を基に自動収集・要約したニュースダイジェストです。要約には誤りを含む可能性があるため、詳細・正確な内容は各出典元でご確認ください。'
+---
+
+## 「Claude」デスクトップアプリに未公表の端末情報収集モジュール、Anthropicが削除
+
+Anthropicは、Windows版「Claude Desktop」に事前説明のない端末チェック用モジュール「Umber Finch」が組み込まれていたことを認め、関連コードを削除した。
+
+AI・LLM動向案件。12月27日、中国の開発者「Wild Variable」がアプリを解析しモジュールの存在を公開、批判が広がった。外部調査によるとモジュールは最大153回のシステム問い合わせで136項目のレポートを作成でき、端末固有の識別子・ハードウェア構成・IPアドレス・DNS/プロキシ設定・ユーザー名・アカウント権限・セキュリティソフトの利用状況・キーボードやマウスの操作回数などを対象としていた。チャットや文書の内容、実際の入力内容を記録した形跡はないという。Claude Codeの開発に携わるアディ・オスマニ氏によると、目的は規約違反のアカウント大量作成・アクセス権転売業者の特定で、12月15〜27日にDesktopのFree・Pro・Max・Ultraプランの10%未満を対象にテストしていた(Team・Enterprise・API・ターミナル版Claude Codeは対象外)。Anthropicはコードが必要な範囲を超えていたことを認め、関連コードを削除した安定版(20.3155.2)を配信、収集データは法的保存義務がある場合を除き削除するとしている。
+
+出典: [ITmedia NEWS](https://www.itmedia.co.jp/news/article/2612/29/2000004472/)
+
+## Linuxのジョブスケジューラ「Anacron」に1年越しのバックドア、Googleが発見 Debian・Ubuntu・Kali Linuxに影響
+
+Googleのセキュリティ研究者が、Linuxのジョブスケジューラ「Anacron」のパッケージに約1年前から仕込まれていたバックドアを発見したと公表した。Debian・Ubuntu・Kali Linuxなどの開発版・テスト版に影響する。
+
+セキュリティインシデント・脆弱性案件(本日1件目、最大3件枠)。2025年11月、「Henri P」を名乗る人物が提出した修正パッチに紛れ込む形で仕込まれ、2025年12月18日リリースのAnacron 2.3-46に取り込まれていた。発見はGoogleのチャーリー・シェーツライン氏らがDebianパッケージを監査する過程で、管理者権限を悪用して指定プログラムを実行できる仕組みで、一般ユーザーが権限を奪われる恐れがある。影響はDebianの開発版・テスト版(2.3-46〜2.3-53)、Ubuntu 26.10デスクトップ版、Kali Linux、Raspbianのテスト版やSparkyLinuxなど(Debian 13安定版、Ubuntu 24.04/26.04 LTSは対象外)。2025年12月23日にGoogleがDebianセキュリティチームへ報告し、翌24日に修正版(2.3-53.1)が公開された。実際に悪用されたかは記事時点で不明で、速やかな更新と侵入痕跡の確認が呼びかけられている。
+
+出典: [GIGAZINE](https://gigazine.net/news/20261228-year-old-backdoor-anacron/)
+
+## クレディセゾン、不正アクセスで顧客情報が一部漏えいの可能性 「組み込みIDの無効化が不完全だった」
+
+クレディセゾンは、稼働状況を監視する社内システムへの不正アクセスにより、セゾンカード・UCカード会員の情報が一部漏えいした可能性があると発表した。
+
+セキュリティインシデント・脆弱性案件(本日2件目、最大3件枠)。システムに組み込まれたIDの無効化が不完全だったため、11月28日に第三者が初期アクセスを得たとみられる。12月24日に不正アクセスを確認してシステムを停止した。漏えいの可能性がある情報は、メールアドレスとNetアンサーID(1人)、暗号化されたメールアドレス(172人)・住所(147人)・氏名/生年月日(各4人)、顧客識別番号(1,562人)、サービス関連のトークンなど(5,919件)。クレジットカード番号・有効期限・暗証番号・セキュリティコードの漏えいは現時点で確認されていない。
+
+出典: [ITmedia NEWS](https://www.itmedia.co.jp/news/article/2612/28/2000004453/)
+
+## LINE MUSICにパスワードリスト攻撃、国内外で約1.5万人分の情報が閲覧された可能性
+
+LINEヤフーは、音楽配信サービス「LINE MUSIC」のWeb版が他サービス流出のID・パスワードを使った不正ログイン被害を受け、国内約1,200人・国外約14,000人分の情報が閲覧された可能性があると発表した。
+
+セキュリティインシデント・脆弱性案件(本日3件目、最大3件枠)。12月13〜14日に発生し、28日に発表された。閲覧された可能性がある情報はLINEの表示名、LINE MUSICへの遷移用に10分間だけ有効な認証情報、プロフィール画像URL、内部識別子、有料プラン購入状況、登録メールアドレスで、電話番号・住所・決済情報は対象外、有料プランの不正購入も確認されていない。本人の同意なしに第三者がアカウントを勝手に作成したケースもあり、その作成過程で情報が閲覧された利用者はLINE MUSICを使っていなくても対象になり得る。LINEヤフーは12月14日にWebログインの2要素認証を必須化(利用者がオフにしていた場合も含む)し、15日から対象者への個別連絡を始めた。
+
+出典: [Impress Watch](https://www.watch.impress.co.jp/docs/news/2168675.html)
+
+## Amazon、AIアシスタント「Instinct」と提携 AIエージェント経由の商品発見に対応
+
+Amazonは、AIパーソナルアシスタント「Instinct」と提携し、Instinct上での買い物相談からAmazonのおすすめ商品を提案できるようにしたと発表した。
+
+業界動向案件。対象は米国のInstinctユーザーで、会話内に表示される商品リンクからAmazonのサイト・アプリに遷移して購入する仕組み。これまで制限していたAmazonの商品情報をInstinctに広く使わせることで、広告収入を維持しつつAIエージェント経由の購買行動にも対応する狙いとみられる。関係者によると、AmazonはMeta・OpenAIとも契約条件の合意に向けて協議中で、MetaのAIエージェント「Muse」によるAmazon上の購入ブロックの解除も話し合われているという。背景には顧客データ共有への懸念、Metaが手数料を徴収し始める可能性、AIエージェントが直接購入することで広告が見られなくなり収益が落ちる懸念があり、Amazonは提携に慎重な姿勢を示しているとされる。
+
+出典: [GIGAZINE](https://gigazine.net/news/20261228-amazon-instinct/)
+
+## 今日のTips: Prisma Migrateの shadow database、権限の無いマネージドDBでは`migrate dev`が失敗する
+
+`prisma migrate dev`は実行のたびに一時的な「shadow database」を自動作成・削除し、開発DBとのドリフト検出や生成するマイグレーションの安全性チェックに使う。接続ユーザーにデータベース作成権限が無いと、`permission denied to create database`のようなエラーで失敗する。
+
+```ts
+// prisma.config.ts
+datasource: {
+  url: env("DATABASE_URL"),
+  shadowDatabaseUrl: env("SHADOW_DATABASE_URL"),
+}
+```
+
+<Tip>マネージドDBにはSQLでのDB作成・削除を許可しないものや、GUIでしか作成できないものもある。その場合は手動でshadow用の専用DBを作成し、接続文字列を`SHADOW_DATABASE_URL`に設定すればよい。`url`と同じDBを指定すると本番データが消える恐れがあるため、必ず別のDBにする。マイグレーション履歴が不要なプロトタイプ段階では、shadow databaseを使わない`prisma db push`で代替する手もある。</Tip>
+
+参考: [Shadow database | Prisma Documentation](https://www.prisma.io/docs/orm/prisma-migrate/understanding-prisma-migrate/shadow-database)
